@@ -21,7 +21,7 @@ nav {
 }
 
 .navscroll {
-    margin-left: clamp(4px, calc(50vw - 600px), 2000px);
+    margin-left: clamp(4px, calc(50vw - 885px), 2000px);
     justify-content: left;
     overflow-y: hidden;
     overflow-x: auto;
